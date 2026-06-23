@@ -5,9 +5,9 @@
 
 ## 当前状态（Snapshot）
 
-- 进行中任务：已获用户批准，正在编写独立新 Skill `xiaohongshu-product-note-builder` 的正式设计说明。
-- 最近一次会话结论：采用“每个产品一个文件夹”；`product-library/` 作为 Obsidian 仓库，产品分析、选题、正文、封面、轮播和图片按产品 ID 关联保存。
-- 下次上手第一件事：用户审核设计说明后，编写实施计划并创建新 Skill。
+- 进行中任务：无；独立新 Skill `xiaohongshu-product-note-builder` 已创建并通过结构校验。
+- 最近一次会话结论：采用“每个产品一个文件夹”；`product-library/` 作为 Obsidian 仓库，产品分析、选题、正文、封面、轮播和图片按产品 ID 关联保存。项目目录与 Codex 技能目录通过 Junction 共用同一真源。
+- 下次上手第一件事：上传第一个真实产品的图片和已知资料，创建 `P0001` 并跑通完整 Demo。
 - 阻塞项：无。
 
 ## 项目速览
@@ -28,6 +28,7 @@
 - [2026-06-23] 账号不参与产品分析和选题生成，只在用户选定具体选题、准备创作正文时读取，用于语气、禁用表达和可信度校准。
 - [2026-06-23] Demo 使用独立新 Skill `xiaohongshu-product-note-builder`，不改造现有 `xiaohongshu-product-director` — 避免旧搜索、A/B/C、复盘和平台案例规则渗入最小流程。
 - [2026-06-23] 新 Skill 内建立本地 `product-library/`，保存产品分析及其派生选题、正文、封面、轮播文档，供 Obsidian 直接打开和后续任务按产品 ID 复用 — 产品不重复分析，新增事实先更新产品档案。
+- [2026-06-23] 新 Skill 的项目真源为 `C:\Users\maige\Documents\小红书产品导演\xiaohongshu-product-note-builder`，Codex 发现入口 `~/.codex/skills/xiaohongshu-product-note-builder` 是指向项目真源的 Windows Junction — 修改项目文件即可同步生效，禁止再复制出第二份。
 
 ## 踩过的坑 / 纠正（Feedback）
 
@@ -36,6 +37,9 @@
 ## 外部资源
 
 - Skill 入口：`小红书产品导演skill/SKILL.md`。
+- 新 Demo Skill：`xiaohongshu-product-note-builder/SKILL.md`。
+- Obsidian 产品库：`xiaohongshu-product-note-builder/product-library/`。
+- 新 Skill 校验命令：设置 `PYTHONUTF8=1` 后运行 `~/.codex/skills/.system/skill-creator/scripts/quick_validate.py`。
 - 账号资料：`小红书产品导演skill/accounts/`。
 - 平台案例库：`小红书产品导演skill/platform-research/`。
 - 全局模板：`~/.codex/templates/AGENTS.md.template`、`~/.codex/templates/MEMORY.md.template`。

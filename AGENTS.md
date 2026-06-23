@@ -35,7 +35,9 @@
 ├── AGENTS.md
 ├── MEMORY.md
 ├── docs/
-│   └── superpowers/specs/  # 已批准功能的设计说明
+│   └── superpowers/
+│       ├── specs/  # 已批准功能的设计说明
+│       └── plans/  # 对应设计的实施计划
 ├── xiaohongshu-product-note-builder/ # 新的最小产品笔记 Skill（设计中）
 └── 小红书产品导演skill/
     ├── SKILL.md
@@ -52,6 +54,7 @@
 - `platform-research/`：跨账号的平台案例与规律。
 - `templates/`：账号和复盘资料模板。
 - `docs/superpowers/specs/`：实施前已经用户确认的设计说明。
+- `docs/superpowers/plans/`：已确认设计对应的可执行实施计划。
 - `xiaohongshu-product-note-builder/`：独立 Demo Skill；不读取旧 Skill 的搜索、A/B/C 和复盘规则。
 - 新增目录前先更新本文件说明。
 
