@@ -1,7 +1,7 @@
 ---
 vault_name: 小红书产品笔记生成器产品库
 created: 2026-06-23
-updated: 2026-06-23
+updated: 2026-06-28
 ---
 
 # 产品库
@@ -24,21 +24,26 @@ updated: 2026-06-23
 
 - 产品 ID：`P0001`、`P0002`，四位递增，不复用。
 - 产品目录：`products/P0001-product-slug/`。
-- 选题 ID：每个产品从 `T01` 开始。
+- 选题 ID：基础选题从 `T01` 开始；周选题、节点选题或复用基础编号时，使用 `WYYYYMMDD-Txx` 作为唯一 `topic_id`。
 - 状态：`active`、`paused`、`archived`。
 
 ## 产品索引
 
 | 产品 ID | 产品名称 | 状态 | 品类 | 最近更新 | 产品档案 | 当前选题数 |
 |---|---|---|---|---|---|---:|
+| P0001 | 趣味早教平衡感小动物积木叠叠乐 | active | 儿童平衡堆叠积木 | 2026-06-28 | [[products/P0001-animal-balance-blocks/product-analysis\|查看档案]] | 10 |
 
 ## 单个产品结构
 
 ```text
 P0001-product-slug/
 ├── product-analysis.md
+├── material.md
+├── opportunity-scan.md
 ├── topics.md
-├── notes/T01/
+├── notes/<topic_id>/
+│   ├── note-plan.md
+│   ├── planting-card.md
 │   ├── body.md
 │   ├── cover.md
 │   └── carousel.md
@@ -52,5 +57,8 @@ P0001-product-slug/
 - 新建产品前先查本索引和 `products/`，避免重复。
 - 新建或更新产品后同步修改本索引的日期和选题数。
 - 产品分析是后续内容的事实底座，新增事实先更新 `product-analysis.md`。
+- 新品种草参考素材先保存到 `material.md`，只做最小 4 区块整理，不做复杂可信度分级。
+- 近期时效、应季和节日机会保存到 `opportunity-scan.md`，默认扫描未来 30 天；节点只做选题机会参考，不是硬蹭理由。
 - 文档使用 Obsidian Wiki 链接关联，不依赖聊天上下文。
 - 不在产品库保存密钥、token、cookie、密码或隐私凭据。
+
