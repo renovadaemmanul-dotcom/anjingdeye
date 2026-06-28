@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书产品笔记生成器"
+  short_description: "从实物产品分析到笔记优化、封面与轮播的本地流程"
+  default_prompt: "使用 $xiaohongshu-product-note-builder 分析一个实物产品，保存产品档案和选题，并在我选择选题后先生成笔记创作规划卡，再继续生成正文、分步优化笔记、设计封面和轮播方案。"
