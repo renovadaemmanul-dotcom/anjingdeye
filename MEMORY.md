@@ -49,6 +49,7 @@
 - [2026-06-28] 周选题文件的 T01/T02 编号可能与基础 `topics.md` 的 T01/T02 发生冲突 — 单篇执行时使用 `WYYYYMMDD-Txx` 目录和 `topic_id`，保留原 `notes/Txx/` 资产不覆盖。
 - [2026-06-28] 为防止旧选题串味，P0001 旧 `notes/T01`、`notes/T02`、`notes/T04`、`notes/T05` 和旧封面生成图已移出当前产品目录，归档到 `product-library/archive/P0001-animal-balance-blocks-2026-06-28-cleanup/`；后续当前链路优先读取 `notes/W20260629-T02/`。
 - [2026-06-28] 安装前检查确认 `~/.codex/skills/xiaohongshu-product-note-builder` 是指向项目真源的 Junction；`quick_validate.py` 校验通过。最小 Skill 的活动保存路径已统一为 `notes/<topic_id>/`，基础选题可用 `T01`，周选题或复用编号时用 `WYYYYMMDD-Txx`，避免覆盖旧资产。
+- [2026-06-28] GitHub 远程仓库已绑定为 `https://github.com/renovadaemmanul-dotcom/anjingdeye.git`，当前工作分支 `codex/product-note-builder` 已推送到 origin。全局 Git 代理 `127.0.0.1:33210` 当前不可用时，可用 `git -c http.proxy= -c https.proxy=` 临时绕开；Git HTTPS 凭据异常时，可用 `gh auth token` 生成一次性 `x-access-token` 请求头推送，不把 token 写入配置或文档。
 
 ## 踩过的坑 / 纠正（Feedback）
 
@@ -70,6 +71,7 @@
 
 - Skill 入口：`小红书产品导演skill/SKILL.md`。
 - 新 Demo Skill：`xiaohongshu-product-note-builder/SKILL.md`。
+- GitHub 仓库：`https://github.com/renovadaemmanul-dotcom/anjingdeye`。
 - Obsidian 产品库：`xiaohongshu-product-note-builder/product-library/`。
 - P0001 产品档案：`xiaohongshu-product-note-builder/product-library/products/P0001-animal-balance-blocks/product-analysis.md`。
 - P0001 选题池：`xiaohongshu-product-note-builder/product-library/products/P0001-animal-balance-blocks/topics.md`。
